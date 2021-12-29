@@ -1,3 +1,6 @@
+# NOTE
+This is a complete list of ALL instructions, although many are only different by the register they affect
+
 ## Math Functions
 ADA<br>
 ADB<br>
